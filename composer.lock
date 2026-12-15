@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d763f16d10db74467ff4d03bf7374fe4",
+    "content-hash": "af6854c00e1ba8f507abd081e2ef9bb8",
     "packages": [
         {
             "name": "dealerdirect/phpcodesniffer-composer-installer",
@@ -360,16 +360,16 @@
     "packages-dev": [
         {
             "name": "wyrihaximus/makefiles",
-            "version": "0.16.2",
+            "version": "0.16.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/Makefiles.git",
-                "reference": "2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af"
+                "reference": "3a47ae473d5f4de2de5aebc21c5fb3263b4294d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af",
-                "reference": "2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af",
+                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/3a47ae473d5f4de2de5aebc21c5fb3263b4294d8",
+                "reference": "3a47ae473d5f4de2de5aebc21c5fb3263b4294d8",
                 "shasum": ""
             },
             "require": {
@@ -381,7 +381,7 @@
                 "infection/infection": "<0.32.0"
             },
             "require-dev": {
-                "wyrihaximus/test-utilities": "^14.8.0"
+                "wyrihaximus/test-utilities": "^14.10.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -410,7 +410,7 @@
             "description": "🧱 Makefile building blocks",
             "support": {
                 "issues": "https://github.com/WyriHaximus/Makefiles/issues",
-                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.2"
+                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.3"
             },
             "funding": [
                 {
@@ -418,8 +418,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-07T09:44:18+00:00",
-            "published-time": "2026-12-07T09:47:29+00:00"
+            "time": "2026-12-14T17:31:30+00:00",
+            "published-time": "2026-12-14T21:20:49+00:00"
         }
     ],
     "aliases": [],
